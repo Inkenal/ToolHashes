@@ -1,0 +1,1562 @@
+[
+  {
+    "Tool Name": "AmcacheParser++",
+    "Developer": "Detect.ac",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "f89434a56b2b080aa4c7af27c9de862192bba171",
+        "SHA-256": "4f6070e0a5570614f6b521835a4933440203adf7c80889a0b890b6f498255a80",
+        "SHA-512": "089500cfbaa9bdb8956b54c8d9d88ebd6e2858be7ae5f2153d411086c1ae0006951a7c63a9871b3c58f91e8f8b2c0021aca8577242530c95f7ef326e434aaa3b"
+      }
+    ]
+  },
+  {
+    "Tool Name": "Autoruns++",
+    "Developer": "Detect.ac",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "36539c02af6f803bc00f3e8971e50c3984118eb9",
+        "SHA-256": "79adbd44f89b86eda347b583a25275e6a5ad9d4c5ccd9ead31ecf1e0b6545458",
+        "SHA-512": "d15365bb1a7484ae63c6595ce59ca4a5660f7de25ae23ceda992c2a092343585131b56ad1e8dec71b282e12d288668e446648502191ff8273363bf4742a97ebd"
+      }
+    ]
+  },
+  {
+    "Tool Name": "BamParser++",
+    "Developer": "Detect.ac",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "0a46e720c175fad1dba6718abfff8f896cc888df",
+        "SHA-256": "234a7c8eb1e1d19b037c70ad17baf621231d21fc655f4af72fe5fbebfc4749ec",
+        "SHA-512": "303fba937307595341d6b65f97b1b4a311e9b1f273c873dad8924c73766c9abe43b24ec87108838006886bbef5554414cb0dfd874cb5b765db3caf5966539e36"
+      }
+    ]
+  },
+  {
+    "Tool Name": "BrowserDownloadsView++",
+    "Developer": "Detect.ac",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "859f899f835226f2e6818680539db9ed2964b4f5",
+        "SHA-256": "d32118630dfc8fb2bbbd700ed480285a61fd6bc787781d24d26573d6fb5884a6",
+        "SHA-512": "3683a34f350c87d4454fdb43299eeff588825806fe43845fb88c1cc69549746a41f85c2c0ae04a8b2f9f2c2fd67d921711d567336dd1fb264e64fb8f0205a51e"
+      }
+    ]
+  },
+  {
+    "Tool Name": "BrowsingHistoryView++",
+    "Developer": "Detect.ac",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "b5e4eefb61bca5dd17394b362a0a0d32f7f0cab5",
+        "SHA-256": "32bc3c4c445534925cf87014d403518a4c5f02af3cade288b450c2ab45ed5420",
+        "SHA-512": "b0a59c55f3e9699a4bde12d949148a10eed53ecdebb1b2a48f5ab5c851e9ac073e13bed040d3e0f9ca600d647303dd8db9feff36f2c349683f3fafa6cc8c25ee"
+      }
+    ]
+  },
+  {
+    "Tool Name": "JournalTrace++",
+    "Developer": "Detect.ac",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "9fcb52d2dbaef2b488f681dcb1bd09ce2c1c31fc",
+        "SHA-256": "bb4354fe78f7417ee4026f0050f6773206c6996d78ef305fc6c5bd42d3cba92f",
+        "SHA-512": "bcdbe6e66747c756c5a589da3d23604d00574fca0a70e634a106db25b62822db2e3b77aa3dfa1cf82260367fa446ce7e27669ac4dcb490021150550ba8e8ef13"
+      }
+    ]
+  },
+  {
+    "Tool Name": "KernelLiveDump++",
+    "Developer": "Detect.ac",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "7c845758971bf46284d4e01bb965e90b3fbc0ce7",
+        "SHA-256": "00e6efe19e39e1499cdeaecf4ad681f0b79859df12876ef90b0f27215b33d73a",
+        "SHA-512": "109ec448e74961b63bd95c78623fbf296d709bee26f0aa9b64381707f95b26f671e75719ab0fff08241d28dfc117af1da3aa0e239dcd35361b296551a4dc2d56"
+      }
+    ]
+  },
+  {
+    "Tool Name": "MFTExplorer++",
+    "Developer": "Detect.ac",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "a25452b73aae7a40792ca61c2ab0d25554234295",
+        "SHA-256": "2a1ca5d90ba0bb69b90f10f23daae1a1d3c12d837d2d220ffe2ae8ce0bef9a75",
+        "SHA-512": "83c822399585f2fdb51e88f3f17dfa9916ebe77b3239e6f354f6116f5dfc9f527d4f575b80b6828920a0d618d43f204dabbf1b267206766d4ab0868f50be7678"
+      }
+    ]
+  },
+  {
+    "Tool Name": "MOSS-2.0",
+    "Developer": "Detect.ac",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "ec408cd09c860c73279ef3e35f2050ad46e85af9",
+        "SHA-256": "b6ce02139ab6419b5f48e6dac2f3d2567e7ba28802f1240be7a490887242fa76",
+        "SHA-512": "518622de8ccee181910dc7b33ea78580ab93307f14106db36f7c7abc3e15afa0fdad186701e7755efea0049ee8754966ebf7df84d71e8c99a156c5a896452b55"
+      }
+    ]
+  },
+  {
+    "Tool Name": "PathsParser++",
+    "Developer": "Detect.ac",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "25ccf1976ce265c5628c30c21855d5ea1cb6a3e2",
+        "SHA-256": "446b9909c74511d2f189f7a4f6f0a56a2606bdb5d620e43c0158e58b27a2ebb3",
+        "SHA-512": "e887f5e2c06c39ee90385dfae948c5b78c67f6da11526344ef4fba36645318f1fc9218704c8ac8d561d1b39b85c59f2d6ffe47a20024e8367528fc2b837de706"
+      }
+    ]
+  },
+  {
+    "Tool Name": "PowerShellParser++",
+    "Developer": "Detect.ac",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "7b54509fbe642347cb3353c6e1ebd61c0f0385b3",
+        "SHA-256": "2b6c5f5b0f7c5415ea6ce343c9274a0fa28b26cdecfa990c93ff8fe366a0b94d",
+        "SHA-512": "40c3bf45dfe3303d4a848efbd2198c90cd76e25c8d74fca3c7eace7535d6fe458b4211ba306d7d80372b514cecfd5619b80a0c5ac4b2d80b251e2c4e2a87a2b5"
+      }
+    ]
+  },
+  {
+    "Tool Name": "SavedFilesViewer++",
+    "Developer": "Detect.ac",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "36cd30745a32a8aca7c137a0c4c92bdf839b6808",
+        "SHA-256": "ea68e026515f3215b127367a52499c0f771dc627f709d14b00036e123895b54c",
+        "SHA-512": "6b8a5355f9ee628a3213e2506425e60c20c4e04a66c59e38bb71a9cc5576683faae7d33f8c077f3e0836c81e5a533dc0876b3f4fd4f3d7f0df7dcad7ada46868"
+      }
+    ]
+  },
+  {
+    "Tool Name": "SRUMExplorer++",
+    "Developer": "Detect.ac",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "b507368604bc54c65f53779be5b3ec328f198907",
+        "SHA-256": "babbc35fa3643884d257fde457a4120556c00c0d08526b5c93a4e820f0616713",
+        "SHA-512": "d6097ded2ff69aa20ac49ae7fb40cfbd614a4d65d9192bca0eec186d80d99fab4320a0c67a14d45132dac47032b4eb3742f5e7d53182c833bd76629354db1184"
+      }
+    ]
+  },
+  {
+    "Tool Name": "StringExplorer+++(1)",
+    "Developer": "Detect.ac",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "ecb28bf6667df9a9f48fa1216e701ea32d9360a7",
+        "SHA-256": "ce3e4cc32f21d9f1a6a4423cf03c41ef8660adbdc18c14d43c71d1912868f236",
+        "SHA-512": "578906e32a56831d6961d1aab91f533bb42f0eb942a2f21a4b1394a09bec6fee2abe69370c781a3e1fdb6ee0b4c50adadc024cf7714b980ea0b5b1881705740d"
+      }
+    ]
+  },
+  {
+    "Tool Name": "USBDeview++",
+    "Developer": "Detect.ac",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "ab35de111f051e44bf7fa3e80ac8e38d5a752551",
+        "SHA-256": "93db1057f382ac3be2cf4a38bfaa4f8d7d6b851567e9381c0ff725623f747abf",
+        "SHA-512": "c3dc0bba2436f6aa6d21eff0e47e73c8b7482b5d7b10112dba4846d505071d6f6318275f21d940f46fbb12957e50d6a7d9890a666a2881df25171ea2a78768ec"
+      }
+    ]
+  },
+  {
+    "Tool Name": "WinPrefetchView++",
+    "Developer": "Detect.ac",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "fb8879d315ff4b4990621a783f2d6ad3ed0dbcbb",
+        "SHA-256": "d00d9d3f9ad5c6dd9cd05850aab57d9835fdd1fddba54f6d5f7692c9d959eb56",
+        "SHA-512": "61dc8e8c34af8349b30e95db7e3088ffb6a4d20f964d040c89e190636f3b6dd07d82af67eae87c9a5bbb85c64d3ade8c8771684e45eacb170f727d5bd45458f0"
+      }
+    ]
+  },
+  {
+    "Tool Name": "Aim Device Scanner",
+    "Developer": "DMA",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "c1355ea894c10b93189d4e8a8dd240ea3a5e9365",
+        "SHA-256": "be1c1de45389725f7b6c54e133bc52a61a63214446079fa9d05af5b003fbbb5f",
+        "SHA-512": "316141e5f440aa26ef07e7eef60a2fc1c5df0bab4f22747ba70802bfa2acec9ec0ff9c8ea939673178aa8701f4e45c61eb2dd5358a59b84b42ec3cf63f942083"
+      }
+    ]
+  },
+  {
+    "Tool Name": "DMA-multitool",
+    "Developer": "DMA",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "64f73e3bd29d00402c99f32e8cf37a027975e451",
+        "SHA-256": "9155745923d5a6bb0bab53dcb00614275352d465e21428dfd25920dd8cf4f93d",
+        "SHA-512": "7f5e7a2130187b1b93b1a3983325d5e01745b003923005c1fdf114d193039787b0f82f27e092848b49aca58172253a40ed85306af0c0905d372ab72a591b02e3"
+      }
+    ]
+  },
+  {
+    "Tool Name": "FakerDetector",
+    "Developer": "DMA",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "15adc49b2b5cd58b4151e2c07af452a996f39e57",
+        "SHA-256": "90786383fedb3158f4dd28841ca0a64e67a59617e730fd55749c1e507249fd6d",
+        "SHA-512": "7d09b950b97e9521110f1d675db7bc86ea715715eb5d3a6fdfbf1c709fd06c262c8f43b5042ec1303e624785450c09e835d755c4f8cae6de376338ef2cfdff53"
+      }
+    ]
+  },
+  {
+    "Tool Name": "Hash&History Scanner",
+    "Developer": "DMA",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "147b09ce83b8d80b317897bfa51d7833a1e28db0",
+        "SHA-256": "c95c662d610b699cdb7f784c5382d4d8022f3c2a73d33028c01e626209278034",
+        "SHA-512": "470bcd693568b1def08f1a5ed1e916fd7aebc97bc577c4874531698a7b16d785b2c65c7fa652b0cc6e15aa48dcb2a6e229a887962af784cb7f7aa1dfa1629950"
+      }
+    ]
+  },
+  {
+    "Tool Name": "HWiNFO32",
+    "Developer": "DMA",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "a39c55a041805a80e35e4241dda6c53b4baf29ed",
+        "SHA-256": "3a8466ef0a55e8db35ba803f65d7521c243d8d0b37715000d625130ac2e7d791",
+        "SHA-512": "079605ba696f5787d5319c61a65334830a82817c2d2a401e86382edf988c8bcc000b6c8e0c60345121c764fab7cf39cca2f897eaaaf3377914262faa3f31b62a"
+      }
+    ]
+  },
+  {
+    "Tool Name": "HWiNFO64",
+    "Developer": "DMA",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "cb37f8eeee96a35f4fed696ed671f161ce380d83",
+        "SHA-256": "8ec6b6363144996c0c8a2a0bd20214bea3767668af288a9e46e767fc776f0d8d",
+        "SHA-512": "a6af8fe4e8a681d8507647426de3e5e1d3a150aa981c4ac1875d51c5cdd5a8e42d3423c10c3a4b3405e3e2bb588429c09774dfd377703d5ffe5b10bb2a009a58"
+      }
+    ]
+  },
+  {
+    "Tool Name": "HWiNFO_ARM64",
+    "Developer": "DMA",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "a0def7265fd2558c9dd9d2bd065306253f1789e0",
+        "SHA-256": "f8eceb554308e87fd7290765af27af20ff436b539fa358761a25b0b59c7deb8e",
+        "SHA-512": "506f7d86210c94e9155d7b8f321e69e7986873d72a0e6a245ed31c0f1da4f3ea5537ebd2072dc45dadc18baaf02baf436c323ada781d48ac2d82f266ff30ff17"
+      }
+    ]
+  },
+  {
+    "Tool Name": "Setup.Api.Dev Analyzer",
+    "Developer": "DMA",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "daaa13037ae5758e5d886f2234e0362141b5ab7f",
+        "SHA-256": "da2d66c4286111a6826d4f37f2f8935d29f8c37e50f74008d0364ce0ff6126de",
+        "SHA-512": "e30eec29fa3c9cc2908a51f27768431ec80230f865fa33e92bc16f6dbc129ebd8cf80f38672bbaf99433e9053ac18c7b002fc12c9138defc3df8095d84d3f24b"
+      }
+    ]
+  },
+  {
+    "Tool Name": "Storm Fuser Finder",
+    "Developer": "DMA",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "8dbb6c6c0e91eef16211e12ed7eaa964be566aff",
+        "SHA-256": "f41cc16ff374dd9fca0a9fcd11c4ed127b3494bb34f70ce85fe356b5544bc35f",
+        "SHA-512": "559964371e4962064c9b9281e1f93b8088c541ce32a4dba43ac80d4b156d5994808632bfab7a8a1826790e0be5629ba68917cf61a6e0324304e19a2baed8771d"
+      }
+    ]
+  },
+  {
+    "Tool Name": "TLP Contactor",
+    "Developer": "DMA",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "3bc7718f2393cefbdea158dad220eef438122625",
+        "SHA-256": "382fc4a77937f538f00511b680151cf13efccf1af9406a29c4670c3aa35dc559",
+        "SHA-512": "508fc830f9994524e911904ebea1ee79b2bdc8f8dbec09283118a15e3a15cbc634af4bb4fba384427fafde1d96b5429dfe49472ff8dd6081ec7bf4de90f22cc0"
+      }
+    ]
+  },
+  {
+    "Tool Name": "MeowClientFucker",
+    "Developer": "MeowTonynoh",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "d209837aa2a11dff1f026d47eb3bdb60063a281c",
+        "SHA-256": "4afce4998dc5a336a6c8a503869bf9331ad2dffae125f10f7d4debfd3761bd73",
+        "SHA-512": "96e94a40a80b2089fe72ae39c39b291f13252413579c5867d00e7437696fbf7778e527a30ed52a0af5cb10d82befd27ecf600d67ced8d3730b807823b4792b1a"
+      }
+    ]
+  },
+  {
+    "Tool Name": "MeowImportsChecker",
+    "Developer": "MeowTonynoh",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "d3b59ac44ceeb0285edb33086e7b6db2fb1d950b",
+        "SHA-256": "33b5ab7cba9111f8b43c07c9b777010c30c7e14de46d275671a486ef9606a1a3",
+        "SHA-512": "71b7cc61ff0c376e1c475c025669ae5dde0ca21a470a31393fd844a8830ce782e4c356c77dbb265433c07f6d2ae8d3a72fc02093359347a89e0cf210be10664e"
+      }
+    ]
+  },
+  {
+    "Tool Name": "MeowResolver",
+    "Developer": "MeowTonynoh",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "ee507a2cc8f6a730fd275a3569b1cb80d9776296",
+        "SHA-256": "cfbb52658b64c4b520e9d3d271e4622f464febf295043a0127e34c07c0fec7e1",
+        "SHA-512": "ac34aaf247072980a68820ca8df21e5c1575d8d1f355e0145cf7d7de14b3693dc5ead88d99a56751192eccc8b7045b764ac84c79f2f27178d686852bd25571ee"
+      }
+    ]
+  },
+  {
+    "Tool Name": "AlternateStreamView",
+    "Developer": "NirSoft",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "e03fc9c27765a6537c41bbda6f975562e5ce4545",
+        "SHA-256": "c1260caebaf148065093eac07d8d5f06281e4dfd84b6d48a8763ccf293accbc1",
+        "SHA-512": "dfe86392e394c7706fdef33cda7abaf9cef2d7fe9c3559d1f43ee4086c67180682df24c691d6b0a0b9929cd42dbf2f76e27e47f6c26921158cef68e2e9667c6c"
+      }
+    ]
+  },
+  {
+    "Tool Name": "AppReadWriteCounter",
+    "Developer": "NirSoft",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "2a46545935d7b92e6f09d338f574993cacb75070",
+        "SHA-256": "af1d955829f80668272fc0873cdd1fa7250eea2013c3a1e2ed0f741ce3f0f34f",
+        "SHA-512": "a3179339fce968ef61fafdd39bd8f17b18feb247187afb5be69314b126d0e2b94568d22d0a2c3f0a942ff33c37af75e10397b4cb784b89a800aa657fae1f3ad8"
+      }
+    ]
+  },
+  {
+    "Tool Name": "BlueScreenView",
+    "Developer": "NirSoft",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "48fdc6aeb8549bf58bc9205eb58dfc6549ae8f57",
+        "SHA-256": "09f3023554be864f31d80f2e7e7c7e824d79a69ddf84f1f02a433e85e866282c",
+        "SHA-512": "6e5ab78e99585f498e10b7bbd5c582ba286431db1d43d88f15cdd33e200714c22dcdc193e37f1a07ea01d59e76a62444df8ec61fdeb44bbb8c849936f03dcd6c"
+      }
+    ]
+  },
+  {
+    "Tool Name": "BrowserDownloadsView",
+    "Developer": "NirSoft",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "095b588dbb82132418c28171c8f1e6f99ba29125",
+        "SHA-256": "a187fd0bb96a0e84407cf397485d32c54f5d2b50140f65b5efed9bdc89330ab5",
+        "SHA-512": "54af0dd1d81f716a6530166f88826eea5be29b2ce38fa5cd35421e114a37f291e54b2d826dd9e55679db8bf41e599dc1c78f64a45c7bf828bd11225b16b6df8e"
+      }
+    ]
+  },
+  {
+    "Tool Name": "DiskCountersView",
+    "Developer": "NirSoft",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "2a8486317b880e1eccb29c543f761f49742855ec",
+        "SHA-256": "07a1d85963ce7114b60671241c5f52e34fef976fc9a1bb88e60501793cf80b04",
+        "SHA-512": "ae70d56e09957320b490d88e55d01d60af925acd91473843f366e6c32b68f11618ba47929505c1c1bd91320564ae47391e10d1c67ab285a4e9d7d521fa679f1e"
+      }
+    ]
+  },
+  {
+    "Tool Name": "DNSDataView",
+    "Developer": "NirSoft",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "aec06641e6973436296992998a8eb22335d8a549",
+        "SHA-256": "25bf300c3edecb740d72b027fe43e0f3b3015b9b153f0fee22783d99dae2b55f",
+        "SHA-512": "eb1fbb1eb22d6f5263ed0b5a8850349b93665f502a5f99720f509e9630a5fc7721222a512cac7826c1ac910d148b17bffbef8ffb50b017579f1e2519f14ef79c"
+      }
+    ]
+  },
+  {
+    "Tool Name": "DriveLetterView",
+    "Developer": "NirSoft",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "a15848d8c82fe944da106a9ce39af803b5d2f6c1",
+        "SHA-256": "4e33971633facdd829ce50546aa86077ad0f8718e78aadf49dd1e756bfc4942a",
+        "SHA-512": "7aadbcd1e808062f0c28be238d03bed4eee3a7207314f58ceea39cbace0b609232e861fdce105b83f3cc72b72aed6b3f6536df7036ce71fba331072c5963d060"
+      }
+    ]
+  },
+  {
+    "Tool Name": "ExecutedProgramsList",
+    "Developer": "NirSoft",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "4f46a16a681b3ffee68bf2340aaf76956149666f",
+        "SHA-256": "60dfc137f00aec04fa4c7014d09fe63fa3cd03ee14ccd4f43d199c36f31da377",
+        "SHA-512": "47492092bd6eecefc2a450be22b54531e99263c97a4bad47e6542d2ba969f96bc50eb9c03a8a9d41cc9504ceac0d6ab2cfdd94c54d8f84a5da2ab71684fa6cdc"
+      }
+    ]
+  },
+  {
+    "Tool Name": "FileTypesMan",
+    "Developer": "NirSoft",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "fe0727d49ff8f5c66bc11a32966d621ef07c954a",
+        "SHA-256": "c3c83dfa2a38e7ab5fe4e69f85001001c8832aa032ed28a5098bc4679d3ced42",
+        "SHA-512": "1d9889f652b6e9b857e9e31bca5649eb77278f124ffcc108374650b4dce142c6bcdb6dee9fdf1f7df1ef9f5376bb5167cf2bca5e52d20bc8252b1ae74c19558e"
+      }
+    ]
+  },
+  {
+    "Tool Name": "FullEventLogView",
+    "Developer": "NirSoft",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "f1456e46f0861170f755a7353b846b55535e5c21",
+        "SHA-256": "6563533519d8d536410796977c1581150dfe40fd048fc3bb80ce4882caf50d7d",
+        "SHA-512": "4eac1ba2cbc6e94d94671bb655f9fb42a05419027d07d5d1a841fd3b11f965a27d945a7273628c00b8ebbf9a205cbf4d5347f9cf60b98cebff95d18e6110911d"
+      }
+    ]
+  },
+  {
+    "Tool Name": "InsideClipboard",
+    "Developer": "NirSoft",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "b03bf4b507b53766ecc70e4cbaedd48b2c5c345f",
+        "SHA-256": "89c7bf5136e5bc1572325197c97fea33fbc9f106b04aa924beb58b5a687d2df7",
+        "SHA-512": "720132056dcb469ea0cf0c5ebff392a3e94f23c903a3b6fd46b5fd4b67f79b8337478513078aeba7592f53f08f758a17ae4932558ebbe3c95f28634b95af2665"
+      }
+    ]
+  },
+  {
+    "Tool Name": "JumpListsView",
+    "Developer": "NirSoft",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "b7f4ce125731505cb4961df217465ef6a94c31df",
+        "SHA-256": "e000c782af989e016efcef1664b9d652b0fee59b011e28154072f7b6001b124d",
+        "SHA-512": "3a3e4412727086bdfea85cb9da8d8994ff2f37aa4c761458ba0006dfd7e6fb72b313940eec5ad197b1026e6af4d10d72cbe85c99e3a245ba2c18141fa633ec19"
+      }
+    ]
+  },
+  {
+    "Tool Name": "NetworkUsageView",
+    "Developer": "NirSoft",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "8e47f8bdec34555bd881e28a1f3d88b3cd7c321a",
+        "SHA-256": "a24b887122a503874da43f71c0457c51d2bc9a355aa8975deb3be2c50b2cd3be",
+        "SHA-512": "dfd91d74621dea0712648ce612847c51c73c561c367fc7f227d81f3b7e996c507e34288330149c2921369fc010e0685d07e987942eed44eceffec649993d8f23"
+      }
+    ]
+  },
+  {
+    "Tool Name": "OpenSaveFilesView",
+    "Developer": "NirSoft",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "d1855fea0a134928b5f9efc71f4e0128e212cc24",
+        "SHA-256": "fa7484f83ff1dfb9fb0f7c412d8a7d355f31f315457222a102b0b1272ce62616",
+        "SHA-512": "37c4d4dc227903277d0f7b52253f2cfaea004d500d5545c749433a2d36f90f42a1bc42c68b969714be72ab4254cd8f0098dccf7ba48c8b29d40ca7a1ba9a0673"
+      }
+    ]
+  },
+  {
+    "Tool Name": "PreviousFilesRecovery",
+    "Developer": "NirSoft",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "4fb69a413b7d93ee1d9df7ebca9c8df4aed3b460",
+        "SHA-256": "e2542db314468b42d7df4fde62449d84db4496474bd3488f81fc1219d2a0852b",
+        "SHA-512": "45acbf8f9b072070b0946cd84fcfc8a5f278b89baec70e0729558aad8573572ce07f98bda90caea5fa624841db655479a530d5d70250f0cdc6f90c2887121aba"
+      }
+    ]
+  },
+  {
+    "Tool Name": "RegScanner",
+    "Developer": "NirSoft",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "f4107efcab86aff6d88d7e3916e37130fd0950c4",
+        "SHA-256": "544e5be03c0722bd98df17ef795967e94bbeb4aa14ae981fa1537fccef0649a9",
+        "SHA-512": "5a6420f9a79fefe8856b16f66c73d15b34fecbbca0ca3defa94741f8def69bef5e503c3a68379ed26482939d004429c01e4eb36d3e7ae33ca1a73ce1f08d6f0c"
+      }
+    ]
+  },
+  {
+    "Tool Name": "AppAudioConfig",
+    "Developer": "NirSoft",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "e24cd7f1f2b2028bb309831152ff597cf029ab10",
+        "SHA-256": "8691580b678eb391ccebf667640b825ce6b53bcbd15af92062712a47ec223492",
+        "SHA-512": "79eb780cc485527a5d4aac9c60debe771c9f36ea2482e4c66815a4a6cad348a48e8af9bc1a7b22d9ab34519f7da8ca08a05f43ef01b67239ee6eefd947bb8481"
+      }
+    ]
+  },
+  {
+    "Tool Name": "TaskSchedulerView",
+    "Developer": "NirSoft",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "9cdca2f9433d851412ca17ea1927ab19ec48b6c5",
+        "SHA-256": "43a522a7394be9cefe241b35fe9e338e65024357abf69abb306012f39e02b2c6",
+        "SHA-512": "1a64f5329159a3e531972a50bb04dce6e0152696ef8525efbfff2d1e74d988175e302d18f88abc840fe891bd0efa5360a48f5c61632365be44911ef3cbee21c9"
+      }
+    ]
+  },
+  {
+    "Tool Name": "TurnedOnTimesView",
+    "Developer": "NirSoft",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "66467b53532e55cb43c3b4e2632124ad80af3dec",
+        "SHA-256": "52237230f3def4db702e9b6ea4f6f337c9d259360ee15a9ccff0da6c33241c7a",
+        "SHA-512": "b6ea52d2c97b10ddb08443cc4e48efed0a249cc22f1ba98a16d327714ff25af6a5641d3605bef01e47491f84e994e61b1619c716a44d4bb486a55d045982b343"
+      }
+    ]
+  },
+  {
+    "Tool Name": "USBDeview",
+    "Developer": "NirSoft",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "e31651694ace2bf61670d50944ff00220c7c0a73",
+        "SHA-256": "15daa515ee5ecd1cd059427122879f910faf0de0f002b87970ccde025d712403",
+        "SHA-512": "7324b1eb041528bd8caea453ea98fa0f3fa0f809bf8131b9b6aa670a54feb0ed659e22bb719d6548fca9a7df59eabe941fa7e602855345537551e94a07952940"
+      }
+    ]
+  },
+  {
+    "Tool Name": "WhatInStartup",
+    "Developer": "NirSoft",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "86d71bd90fea9da846923a0cb4987a0a83d9293d",
+        "SHA-256": "15099976118e7caa876f4d33fc948e29009509115557a62a9c897024dc62d26d",
+        "SHA-512": "da05c98c61f1fec808e0b8040d92c401cbac2ee101ba8d9961d1230850b425737695cb7c265c9464b3457cd1dba08068e47d53ea1e63d95632cbcd45d3082027"
+      }
+    ]
+  },
+  {
+    "Tool Name": "WinPrefetchView",
+    "Developer": "NirSoft",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "0a074d1d18524ba0d08d5c986d625e9e3c9bcef0",
+        "SHA-256": "ccde97bb6fc523a56f17625ac7f9f3858247e7df439451423c5e2688793bdf9a",
+        "SHA-512": "553d97797e3f18112f1964bad737030c6b63a62fb3df29a07c72de33682b938605e3912e4cb1dd96c9e46b7b7a1c0b558a46123556e07c792c9dbe30f8e1e85a"
+      }
+    ]
+  },
+  {
+    "Tool Name": "AmcacheParser",
+    "Developer": "OrbDiff",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "b3fffa58605b541ceb076ea158eabd6f11bbdbd3",
+        "SHA-256": "da4dc35e281808dab936ebc41c8b332def3218282fb1d9e10e97627eab21b4d4",
+        "SHA-512": "9925aae6690ad349bd1c8f0d5fc85d7a4d29e5be34d9e433dea157dab6cb798f8be1fb40c43d465e98179220de0e383135720ed2032c77923ee4040d12e0337a"
+      }
+    ]
+  },
+  {
+    "Tool Name": "BAMReveal",
+    "Developer": "OrbDiff",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "e35081cfe01e10f7d4bc61a453a57b12258fa6ba",
+        "SHA-256": "4857fabf9c7ab1e44c59af5767f39b17686d8aae1098372c454e0c0ffa4550ac",
+        "SHA-512": "eb8cf57a016a68b072068b1d4e2a6d0bbe5b8ef3abce49fda580d45efd7af38b922e61c88082f646cf2f5099ddc7c781bf78393fdaddc51b796c598a420110b4"
+      }
+    ]
+  },
+  {
+    "Tool Name": "CheckDeletedUSN",
+    "Developer": "OrbDiff",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "526a28aff0422464f6e308bcc9828fb574ca8c89",
+        "SHA-256": "3cc655225c8f9b829ad446e4390c5c738f8e3ddb560493a52ee269aa00aadf42",
+        "SHA-512": "adf862c16caec96ca0a041901f4f31d72d9247685cc830df2a29cad38f1526488ab9455f8095cd07e708bdacc72c007a17d5322f4c9f8589e41c1170dfd60079"
+      }
+    ]
+  },
+  {
+    "Tool Name": "fileless",
+    "Developer": "OrbDiff",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "8509b94b21a73386bbd84f41e30e2d810477e9bb",
+        "SHA-256": "245929075877337ec4565160ea68a2afa3e5f7732f0087ddeffef43dc43afad4",
+        "SHA-512": "7f03fb4529f2687825f27391b474c2a63967a4712fb5d5cf7650719cc32e3a3721c1caf13f5cabbba7ed1187374e2ed2309ef946d39761a8df2e722d6eeaf0fe"
+      }
+    ]
+  },
+  {
+    "Tool Name": "HardLink",
+    "Developer": "OrbDiff",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "adfbea2b73410e010595c4d0a58101136c2f4d3c",
+        "SHA-256": "984bb935a86aca574851307468b2ad619d9ff80538be370c369cb12c9d7600e9",
+        "SHA-512": "dbffd10ccf07654bc986e5a9bad5967946937589eaa94e1e123b175873bce6833b3a393445724dfa3fac3193660e493c05a2ab161a3a23db084e833f817b189a"
+      }
+    ]
+  },
+  {
+    "Tool Name": "InjGen",
+    "Developer": "OrbDiff",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "060cedeeec628b3c0049742a52bc5a81cdbb3a6b",
+        "SHA-256": "226ebb238f0bbce73461ed28820d2f8eee55f8bbd5aefaa83dc2cff641e818c0",
+        "SHA-512": "a618f24d2ab216b34a6abd4a3c54daff26f86dfe22fd80c5444cffd13abd891c70e2943f5621e5f0cfd624474c5f394ee1d693427d1bffb8e2b28ce249f0e5bc"
+      }
+    ]
+  },
+  {
+    "Tool Name": "JARParser",
+    "Developer": "OrbDiff",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "7581d9ed10430fbb179def6330bd7aaf5ceca278",
+        "SHA-256": "68cd2b0427f9fb48f68141917f2b1eac6824f7f8b59ccea708052246437da736",
+        "SHA-512": "9e4bf1892053c76f758f98c002c091c38439138ccf0fdae1c913c4cdc955a14a40fa9e03194355b716d143e0081839e3cfff0b318aabf22bb0314beb381e861a"
+      }
+    ]
+  },
+  {
+    "Tool Name": "JournalParser",
+    "Developer": "OrbDiff",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "565248be0fd1d1b31239e096b913264cba97cf0d",
+        "SHA-256": "8195c6237c41e0deb6783e151f0ec37c93830b7c730e2c98d67b1c0c1e3b7657",
+        "SHA-512": "9477c02580c6c89189ade42d09a16942941480ecc3ca55474c27032ec2a942b82799b744cc87b5d2c93313b67d4d236d9e5f35d24002d840f608df35fa2ac3f3"
+      }
+    ]
+  },
+  {
+    "Tool Name": "PFTrace",
+    "Developer": "OrbDiff",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "c131e8c80e9e5bc845773165c87aca52ff5f1ae1",
+        "SHA-256": "c0d8a21406d6c7cb1a5a50f288af70d833a7c065fa0528819d322c9efec02efc",
+        "SHA-512": "834378d22920bf63c57e6d39b427fa925cce9a69a00f45e09550f370a5e28bacdea2339afd6c623945fdd6951888db1bb319d7f4403703b5e3180cc5e9d810c6"
+      }
+    ]
+  },
+  {
+    "Tool Name": "pv++",
+    "Developer": "OrbDiff",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "485b158f589ae1b2938e07304f597cceb9f2b708",
+        "SHA-256": "4a759585a6f37f96f6aefa72db7f2ad79d607d682523e6f30ea259cbeb42c567",
+        "SHA-512": "cec605eeba8efa1964011d7adb8e6c30a20777181b83c528f15affcde2ae9643aad638e84ec5f8a4a9146fb82e1b9677424df041ade27819082c31ec9336cea5"
+      }
+    ]
+  },
+  {
+    "Tool Name": "stringsparser.1.2.1b",
+    "Developer": "OrbDiff",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "051db04e83d9b2ac91fe01041889975632677f24",
+        "SHA-256": "0453ba458b362ccfcfa502cef1c20d1ffb73c65cc0dfed1bba6b125d33e54fd2",
+        "SHA-512": "f868e9c1769206e8470dde5fbb1f753cb1facaa4bb62bcdad8f4098406731a6a075955ebf319b9bdcb5be92da85a2532455240c5984159ea1158203930888aa7"
+      }
+    ]
+  },
+  {
+    "Tool Name": "UserAssistView",
+    "Developer": "OrbDiff",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "7fee56b8f4ae400ca619fe8fcaf2bacaff570d29",
+        "SHA-256": "65eed4536f1aa21fedd3e92ba32b9ef3682fcaf065d5c61e1239c6b7bf974c33",
+        "SHA-512": "e62b6fc479c1b154009f33e1faf06daa905dfa7bc909afac609855a25bc97618c4774eee8afa7c3dee3d1c76575c3e1cf3c4d5585e5591bfa988c85b1a78643a"
+      }
+    ]
+  },
+  {
+    "Tool Name": "accessdata_ftk_imager",
+    "Developer": "AccessData / Exterro",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "c5d21551489a73c7058913ffd4251c22f67832b6",
+        "SHA-256": "0b5f41ef934db0c65050122bec743e8f64e97b4c11fc394098cc1056b4dafa8f",
+        "SHA-512": "da666310725db9626a4f2dfb1c91609df604c9bb27230ebb2e5bec5435a65647bd3e720fbc3a4c188946cc0631d8d4e18e51dae80b195e2625d3653642cfe5db"
+      }
+    ]
+  },
+  {
+    "Tool Name": "AltDetector",
+    "Developer": "praiselily",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "8356d681751a4f3d81d13363196d7ebd7f2c1c7a",
+        "SHA-256": "69dea9cf470dba5e4f94c04dac18a89f06748e59a78d4b658dfddd449b3319f9",
+        "SHA-512": "3ffd97eaab54e5a2521f9f59423a3fbd529b45dfb1303eb7c91a11a68c806f95cde2aa0edeb35d43e0b2579862c19a582e2b9d5e6e0a5b8d4264e31dd260c59e"
+      }
+    ]
+  },
+  {
+    "Tool Name": "die-update",
+    "Developer": "horsicq",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "ea2248c47c7a18325aa34166cb9c84652c25d5ff",
+        "SHA-256": "914c2b8d302605553704618915277773fc30610108345fdc21af93de2ef08c62",
+        "SHA-512": "59becb33d59c11c1781ba59b4a6008931101cd29373033b5f28d988eeccdae309eba93ccd83cac2ed0104f45356078513a4091164d42db3af51f10b5d636f997"
+      }
+    ]
+  },
+  {
+    "Tool Name": "die",
+    "Developer": "horsicq",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "2bdb24eb51a9b558268910df427ed0076f2feca6",
+        "SHA-256": "e2deb698247d67e81119a6412d47e774a5d4dc8e234c60f0564f54503e38eff1",
+        "SHA-512": "8c3d2f993b4822265aa0a04259874079534daa11b4ea20ebe559ab3089e7fd127ee0e9adbff3896d5117d1daa619f32741cea35a1268c58554bee3bdde89e09c"
+      }
+    ]
+  },
+  {
+    "Tool Name": "diec",
+    "Developer": "horsicq",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "005330a7abe196d6cfa9f054ce719866914498d3",
+        "SHA-256": "207cce0648010df1dd24ed0626fc8646a6f4437309d2aaf0e9dec1776eb8881e",
+        "SHA-512": "848222aea409c70eb6eb1b59ad8978bb89a0e9d80ea62af489798f21528fdf742419dd8e224e3903f8511729ac1b015a91f9720e2b7fee3047681da6eb146045"
+      }
+    ]
+  },
+  {
+    "Tool Name": "diel",
+    "Developer": "horsicq",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "c0107cd85a82929532cdb5be2823df4b69f05df7",
+        "SHA-256": "adc17d5a0d1d8c3480cd4f6e7cd48d28765dda585646809d3bbb98450f20c973",
+        "SHA-512": "d53da46906fd67dd09c1efef8fc8a30ecb11d860bd4d3b53a17cc67b24b1de368d6636b652435a578275c3b2851012b4a94242213114151beca57fb6928e7d65"
+      }
+    ]
+  },
+  {
+    "Tool Name": "DumpIt",
+    "Developer": "MoonSols / Comae / Magnet Forensics",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "95f7b26cd15170a3043d6d1f049b2a88fb7a5c5f",
+        "SHA-256": "6a484c1db7718949c7027abde97e164c7e7e4e4214e3e29fe48ac4364c0cd23c",
+        "SHA-512": "58bdd11a5ec61d29241dee7d8ab6f8f65261a1145d7f6ab6c01d539068ff9f4c8fe98045df58a60232c682f58b4671c0c7073763eac68968ace8bf37c428eed0"
+      }
+    ]
+  },
+  {
+    "Tool Name": "Everything-1.5.0.1424b.x64-Setup",
+    "Developer": "voidtools",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "f4f171ebfd921d9349450b44d0acaa243216d9b7",
+        "SHA-256": "ca2b380da56fbbe4a52332ec451a5c88c36d98c795be01f6f43730bb6db86652",
+        "SHA-512": "ab1008e967477293dbafc9f851d2340ac9d233ece06b9b4c7e29ecfca38d74627b1228e59e916d4183e08a59a8a2104e0d97ea2d00ac5a69ef621b136c7562a8"
+      }
+    ]
+  },
+  {
+    "Tool Name": "hayabusa-4.5.2-win-x64",
+    "Developer": "Yamato Security",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "4f6ba7a674b28c772be847249fc85115eabcb45f",
+        "SHA-256": "80ccbe484aefeab12d869a55c6351636b140e4ee708677cc11c90724d47954f0",
+        "SHA-512": "ea08b86b3b9056b41906f3ad3f08ccdab75a1f2100717d1724896cec5e28c52bd16222bc5c33f11faeeba7ae9e5e8a8eb9daeddb76beb5863fa19a7715330a5e"
+      }
+    ]
+  },
+  {
+    "Tool Name": "hollows_hunter64",
+    "Developer": "hasherezade",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "c7becffdff298566369b77f5c6e9181901253441",
+        "SHA-256": "56a58a8bbf2cec9a5c7c68129e8863af6181fb51dfc25226f1a756aba66b4707",
+        "SHA-512": "1a12a9b315d0eae5234e0f8d02af7f8dbadb4125575b346574afdfcab54e02efd1ee4884fa53ecb285be0696b2044a2350a53b29a97bf0b1cb5200c76635d7a3"
+      }
+    ]
+  },
+  {
+    "Tool Name": "HxD64",
+    "Developer": "Maël Hörz / mh-nexus",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "5cb16e51c3bb3c63613ffd6d77505db7c5aa4ed6",
+        "SHA-256": "9d460040a454deeb3fe69300fe6b9017350e1efcb1f52f7f14a4702d96cb45ca",
+        "SHA-512": "0014192bd5f0eb8b2cd80042937ccc0228ff19123b10ee938e3b72a080e3f8d3d215f62b68810d4e06b5fad8322d0327dcd17d0a29fd0db570c0cd7da825634c"
+      }
+    ]
+  },
+  {
+    "Tool Name": "Jarabel.Light",
+    "Developer": "naycat",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "ddfda314078dd754b8b92cbbdb82cde7baee5521",
+        "SHA-256": "cd5e4014350193ee2dde524f1ef91ac8bf847d87551fe1f6f1767d930c8dd29f",
+        "SHA-512": "5fc097a4dbe94a9ce12219370e839de0100a8a885da488aa1f72d74cbc5d7a0668babf0f4130c6ecf6c74abc4fe335f8322834a74ca71c22a6e216202e55dd87"
+      }
+    ]
+  },
+  {
+    "Tool Name": "jd-gui",
+    "Developer": "Java Decompiler Project",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "ee8abd6745fd138e18b1b1446319586343f7e68a",
+        "SHA-256": "29239e846675f6d9b8daf8feee995b9e2d979acf66fde752811f672f4060b896",
+        "SHA-512": "571f1fa038a7856e756d7b1cf6e659859eb6be72e320983d72934d6d2ecc63d386553beacd8c4ea5bece035d8dee0fe3bed0026ba3450cb06a49cd2398bfc327"
+      }
+    ]
+  },
+  {
+    "Tool Name": "MarsPixelDumpAnalyzer",
+    "Developer": "zedoon",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "ed2a610ea8c93af9831cae4bbb13d88453141538",
+        "SHA-256": "99db0669e7e8509ca165555c93c1f6c1dc964d33ccd45b50681680096702bdf0",
+        "SHA-512": "9f047f79253ff99e85d8d0020324d03fb1f26c8dc0ff2cbe13f66fdcca420ada2ee12b94b970e748e7a5ebe8d4eb1c4b65d6d9df098b47eb3c9ec9d3e2d5765a"
+      }
+    ]
+  },
+  {
+    "Tool Name": "MRCv120",
+    "Developer": "Magnet Forensics",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "6fa7c189b736808c66c82ccf5f4aaa11f995c95a",
+        "SHA-256": "72dc1ba6ddc9d572d70a194ebdf6027039734ecee23a02751b0b3b3c4ea430de",
+        "SHA-512": "6559fb6fae7f8bcf17678d1e4d0b6e114171b8a8ad5428ba5f18eddf590ac4bebd785d3357494c009fba63f21dec0d03de448098c01fb0f7af3813405da91f28"
+      }
+    ]
+  },
+  {
+    "Tool Name": "systeminformer-4.0.26241.138-release-setup",
+    "Developer": "Winsider Seminars & Solutions",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "3257073899d9e91313df366d42dd87040bec45a4",
+        "SHA-256": "ceb46bc42cd9993a3a8e9e7002d1f1715e3d2a077d5226d72612e2b8578e51eb",
+        "SHA-512": "a21a743de65e95e8bb5affc57bf91fffb21a6e82f62ca920ab3d68933db267f4f71d73022bd7962071c534846652aa00c276ba5c4095d2400c540c0ef584694a"
+      }
+    ]
+  },
+  {
+    "Tool Name": "vol",
+    "Developer": "Volatility Foundation",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "98717ce849ec2a3a15c586c359a3275c0fc79afe",
+        "SHA-256": "300eb2b421a9360d0e460dbc07e86ceb4a5a3227b44f40c8d80718ef9086a28b",
+        "SHA-512": "20021f4f2eb90f49bf4b2dbd5d1978aa023debac4c2d08b3edad1643164c0b51c171ae07807f9697984dc49f1e905614289fbb395a5273cb1bcc5f2484ad669a"
+      }
+    ]
+  },
+  {
+    "Tool Name": "VolatilityWorkbench",
+    "Developer": "PassMark Software",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "18358ba618cec373f933480aaeea36c43df0c52c",
+        "SHA-256": "6b20238c194fcb9b2f73b9e63eb3cc35ec7dce788ec04ec72971bca41e59b05a",
+        "SHA-512": "0183320c1ca035e700a7b278a4bbd7f9f108efa8eac5bb656df78a30cbe37e2773120d16ffeb12fa5b311d48ac285479ac7152aa6ce426e6730a89cab04c48a9"
+      }
+    ]
+  },
+  {
+    "Tool Name": "BamDeletedKeys",
+    "Developer": "Spokwn",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "06de6eac4fb25f2ffddd4c030b13f58eeaddc99b",
+        "SHA-256": "081fc5758143a1b09f69323ee6af56e523603738197d12441c58c6f0870f1e14",
+        "SHA-512": "75ed6ca2b32840688185b4186f5974a915147ca6f0f6624c65d00e6b1874ca3b3d53aa082289dc4fae41ebbf9c58f7ee480e68db42a99f457aa64d3d72fe6d3f"
+      }
+    ]
+  },
+  {
+    "Tool Name": "BAMParser",
+    "Developer": "Spokwn",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "6ae99e12a438c2b85ac94870cb7d7d6c77531391",
+        "SHA-256": "2e7c984e220a8ee2caf781b945d1d58c5e7571f8f2e071517255a90e16d2398c",
+        "SHA-512": "a2072a340fdaa20ad2e162b19fe91f7163d1ee39b1acae4e1c4804ec607d5ff11a9fc7c518f0fee2a17098638d62274dbb36655bb59a23e810561b904b17de7d"
+      }
+    ]
+  },
+  {
+    "Tool Name": "espoukenBitrate",
+    "Developer": "Spokwn",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "d9126c7c7f7d5756cdd94e6634ccd8a05b68f699",
+        "SHA-256": "fb23392f77c498dd6db4ecacc0c516423588b5caa8bfc68de7818a12a01ee6f2",
+        "SHA-512": "112c55206ebd68f87404de9382d0dc5672e64395d1e621471770da70db801d84243cd20b988f435498bc5e71eae04f027f5355602229f78341eba14a59b52370"
+      }
+    ]
+  },
+  {
+    "Tool Name": "JournalTrace",
+    "Developer": "Spokwn",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "bd8073b906ed21ac78dcbc8e75a4a78b47761b27",
+        "SHA-256": "8fb81630da2eb82f8c9b4a8eaaff5bbeb3257d9e0bf7af44c6b16b50e98150e3",
+        "SHA-512": "a3076bd8bbab9b90efcc6a001837fc06e7dc3d693be461da662af890679bac3c515b81d864e7ddf2f53663cb08024c4c6bcef570f091e7f41c87c6006453c9df"
+      }
+    ]
+  },
+  {
+    "Tool Name": "KernelLiveDumpTool",
+    "Developer": "Spokwn",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "1a84e3bf1e0bae2e7b0c751aae59564cb863025c",
+        "SHA-256": "b28ea771595d1a020ca04af2bed7008b9e6a65bb23ac9fe385aaa3341b21af9e",
+        "SHA-512": "c60b7adf2ec0064118026a657f975c312bdcba9db82370801e81e4c2bd40ca5a0dbf05f016e1e70da8076b2878e091e37b60f628491e23c338d4ffcbdb584506"
+      }
+    ]
+  },
+  {
+    "Tool Name": "PathsParser",
+    "Developer": "Spokwn",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "d0ce097b13f247a15396e58ebacb3a857ec6bfa8",
+        "SHA-256": "2ea132306a724cd5980e635c3b4a372cf066bb1b11ed70056950a4cf058fdf79",
+        "SHA-512": "d3ab0115df278ff17ea95c7cec923e581b7023533b203448fce194a6ce87bda9b9e8de91031faf965501f978d9b8d730a0a08eec88bdd9329413780942857602"
+      }
+    ]
+  },
+  {
+    "Tool Name": "PcaSvcExecuted",
+    "Developer": "Spokwn",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "99c35633b4c25c8c0c0c33d8ebd725898f5b4fb7",
+        "SHA-256": "09bfe7c5a26ea3e377a04fff2df2fdc10f04eaf00c05cd579a5de9a080621dfc",
+        "SHA-512": "1ef56561279624b36d5753f6e218ea62b1c8747b06914a89395c96747ffe089c73f90414965de4a996567cf9407f9889d4c5086faa3e5aa633acdf7d91822867"
+      }
+    ]
+  },
+  {
+    "Tool Name": "ProcessParser",
+    "Developer": "Spokwn",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "1d5bd05188674e95f9f5475172fbff7b0cad1dc4",
+        "SHA-256": "659784bee0bafc1d2042b333f87427ea388f5a5441f2a128d2edc9aa349e0d66",
+        "SHA-512": "098f00e8551576799d0d4b7489d474835aaabfaa95c489d20316c884a3601c95472da9062a4fdd78e57125a98db5db7a4861b5a7acfe166433fe9c054b86a414"
+      }
+    ]
+  },
+  {
+    "Tool Name": "ReplaceParser",
+    "Developer": "Spokwn",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "018824f70489d103a54a240fa83482f87f233aef",
+        "SHA-256": "9f1722e2120d814dd6c5ef4810343982619fd71acb08d29412190046ced59da0",
+        "SHA-512": "728ab1742332c00a54685131ecf117835f5b045378987700458f674db31abdc0fb246c474a0ba4ab4ef774db21ae3a0d5eb94937ffa8ee9abab198c48a6cc6a5"
+      }
+    ]
+  },
+  {
+    "Tool Name": "Autoruns",
+    "Developer": "Sysinternals",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "d97259c9a810f95e6e373e2e47219e0a3008da38",
+        "SHA-256": "a5a9ff18d1e408aa2b116112c5c6df92afb7339fafd926f57e5d2862c4300eba",
+        "SHA-512": "71f2773eeb4c11d3d98723b131ee383ec98210e1596d2fec8c0ffa9a469b4f49924870132993c5a8174dbad384d33d2162e21c899ac6a6dcefec28044f75991d"
+      }
+    ]
+  },
+  {
+    "Tool Name": "Autoruns64",
+    "Developer": "Sysinternals",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "3700bee5df7ea73a57f9e936cd8a16cded5221ff",
+        "SHA-256": "5602341a829b443ed997e1cc39b0cb8e8e66863dc706a7ebcaf981bbd64bb8db",
+        "SHA-512": "2d7c3038bc8ca9e3869357ea0947408d52cd83f31d122ea931d7fd804c74b4f079b433a402ab22a53f48f72393694e85ce6c5b4673aded330626dee03d0d0fc6"
+      }
+    ]
+  },
+  {
+    "Tool Name": "Autoruns64a",
+    "Developer": "Sysinternals",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "2cf32303cdee2334f05df4c2b77490caa77feaf9",
+        "SHA-256": "376ac109611dc7dfc0a4846d4fdcb3f8e5a82025c36abf40dd2e4804176582e3",
+        "SHA-512": "0ea719d26da8b209f9e0ecc78dd04659aad86f7bc2e43d7c796f172b64f1084653bf96a10d69c6b0baa1d4a76560d0141acdf178cab179069b2c87259cde014f"
+      }
+    ]
+  },
+  {
+    "Tool Name": "autorunsc",
+    "Developer": "Sysinternals",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "059ffdd3023b8718e57120cae18e8a753a285be2",
+        "SHA-256": "f06ba3a8b1e0c047717146678f12fb5054c7dd36546c34be0c34d3dd702662a1",
+        "SHA-512": "95a2c6c91acdbcac5978432a226ce0346b97df226911de0d0b5c8c04262b483b025d7e5340a22d207e72d77b2d63a4a8e637f036015f4ecc4cae5d41702c169c"
+      }
+    ]
+  },
+  {
+    "Tool Name": "autorunsc64",
+    "Developer": "Sysinternals",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "02d23b0e79ee93cc245e90a9f042d43ba3aa5a1c",
+        "SHA-256": "04d022acdabfed65b79e52b92ffb95055901a708332fc24182180ee814f2fc33",
+        "SHA-512": "a320f7eec450c5f3ebf0209dcd5fa7cd66a7bb6d5157e98c0d7f2425873abcd6bdcb0722f8e584c59fe3dac7b1d98a5856ca303f142163dd840e39bd233338e9"
+      }
+    ]
+  },
+  {
+    "Tool Name": "autorunsc64a",
+    "Developer": "Sysinternals",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "dff236c47a05cc138696c7845af5e80da7d2e63d",
+        "SHA-256": "71399cbf6e0173ed4021732aa69016bf5be927eb4af41b6481f4b13080e6dd9c",
+        "SHA-512": "a3d6f7bb7af77007ebad38a8b3dc601969c5db9e2609efd3808f158a3ffa96c2218be916d2edce3273c3ff1a6f259c6c723842e255bb3c26c9f0a1a4985cb16c"
+      }
+    ]
+  },
+  {
+    "Tool Name": "procexp",
+    "Developer": "Sysinternals",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "307bde5fc35a75e884cc04f962b427ae59128724",
+        "SHA-256": "2d646e835d45cef90a74344079072b1dd88de03aa3c98b7e3b5ff0e1c59b12bb",
+        "SHA-512": "495d65697bde6f84e60794ed0f2dfe770041e812996db593ac8168df51e4cd22f99ad0ae1249a9b40f2cdcc74b396d1cdd7e20137a6fbd3ef8644b70a8cd8f23"
+      }
+    ]
+  },
+  {
+    "Tool Name": "procexp64",
+    "Developer": "Sysinternals",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "1d9dc5b35111c2e9c746252082ce6c3934741b45",
+        "SHA-256": "d5a3d8ed5ef2f50920cc36ce53c722c1cdfe25860223d4cfd8a03a081d0455ff",
+        "SHA-512": "28984a49482e57fd872d849f38a56fcd4e07905c829f61225f9e1b05c727871f80e2897cac27fee5670900a5e0ce45d676827b2037afb6ca73ed3ec6e41a58af"
+      }
+    ]
+  },
+  {
+    "Tool Name": "procexp64a",
+    "Developer": "Sysinternals",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "91a2f67f7f01f72498c8094e2fbcbfd75d7ad2f1",
+        "SHA-256": "bc5db30f0c95a54fa2d372adc2db678b9899722173971da077d434670a0d0add",
+        "SHA-512": "101905d9d7af7d8f0801d8c9439508b18aa1409db8511dc87a8ce58a77ff5d8ec581da37c2b0de36d73ef6006d0c30aa6971dcd94229f0fbefebe1c58ce09994"
+      }
+    ]
+  },
+  {
+    "Tool Name": "Procmon",
+    "Developer": "Sysinternals",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "c20ff6f0e8a02988b0d0faaa2ba34f327f778873",
+        "SHA-256": "106ac64d3ab527852de3b6f0c5273d2e2609af7235f8d6236b83a45f10c8a1bd",
+        "SHA-512": "7a8ea9bfff47a4e3ac34ac2737c69ac7cf10c373cea5532f41aad59a66ad8fd8f72a6a05c04dfeeeb740462c46b9ff1a06aef33f29090ae7da3715bdd8e6d97e"
+      }
+    ]
+  },
+  {
+    "Tool Name": "Procmon64",
+    "Developer": "Sysinternals",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "3afadac778e55aa8de6c18129f9f02624173e35c",
+        "SHA-256": "29d4969de9fe274c1b89147612ecf7cf1df5e5ee3cb54daad6641fa9a64ff54f",
+        "SHA-512": "a59388f3656b7141ae4afcda5bba850baea439acf1e4bf39e00b5daba96b4a0cf7017c1b6479ac7bf463a1ec9826a494552060ec80dbe1e2239aef86c9671d78"
+      }
+    ]
+  },
+  {
+    "Tool Name": "Procmon64a",
+    "Developer": "Sysinternals",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "a4036db9145a3b89e0699a51d8dcc9318e32d440",
+        "SHA-256": "966eca5df392376d01bf3780658e5605c1715728caf92bf6a708fe72e2daecfa",
+        "SHA-512": "384c63cda728581ad60be48130a473b526ee359f22abb52e3fa89ab57ce85d2df5cca7533002981638d1edab932ac046b9fe9c77b97e6e1f6a788a149c4be1c8"
+      }
+    ]
+  },
+  {
+    "Tool Name": "procmonc",
+    "Developer": "Sysinternals",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "8286f6f7366d3106a04dbeeda30731d312a44e88",
+        "SHA-256": "49dd3b03939d898fe25f3cde939fea10b59f8e01868d26796cdec27304e262c9",
+        "SHA-512": "7731d12d0d356290fc8ba0cce1ae14df74e112c1e58659af9540347d249b1ccc65eb34827b1f2c37dc4535acdfa58ae9be72c45ccc1bcea7c6accf9394b58db0"
+      }
+    ]
+  },
+  {
+    "Tool Name": "procmonc64",
+    "Developer": "Sysinternals",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "adb69af7b18ff7e7d0b603d6628c07fcc2a76054",
+        "SHA-256": "d692ff72452f21e405e377ba7625110b2538379139bc9412be82b29a63cd4e30",
+        "SHA-512": "68eef44ff3c483cee8f09d9badf5b0202d94e0531e3c2fc39cbd6629029c3bb9c194cf74cc5bb198e33418a5cd266fa4d0d4f4b1f2125939ad0e69f46d139ad4"
+      }
+    ]
+  },
+  {
+    "Tool Name": "procmonc64a",
+    "Developer": "Sysinternals",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "f7bcec0baf33ca2b2898fb6048f76e8fd5caa727",
+        "SHA-256": "14036301824f96d537d0ce1390873de8b1727f582dc2e8c4054db3a62183f9a2",
+        "SHA-512": "7686314e6a598ffdf55f7102b22fde718953925b6f7f015f4365c75f836d99d9afbcfde9c4db41500115509a1f89f55d07c957891eea59151d11ff7b59b45ead"
+      }
+    ]
+  },
+  {
+    "Tool Name": "strings",
+    "Developer": "Sysinternals",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "9efc50edf5a7c92d51503c78efbe755313871e7b",
+        "SHA-256": "a7553d77edca85bec980e38e69bf0e9f36962f20be0ee759e9a96030d519c5a0",
+        "SHA-512": "03b8574b3948bd54999b33b2d4b7bc0fe27ddbdadb6d0e5b4a2ab97645c071ae32c661b76384aead0bd1594445e1d152ffdae4eda585bbbb55b90610bf40c5f2"
+      }
+    ]
+  },
+  {
+    "Tool Name": "strings64",
+    "Developer": "Sysinternals",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "510c712a3ae8f376070438618a50c7399ef8b0dd",
+        "SHA-256": "05dbb43499bcff44424c7ac2d987ea9e9742cd90afe360e84ba0bccade17f71b",
+        "SHA-512": "a91c379e22d2d313c39f7f22684621482aab8e200a68fae5e09b0c5762b002f35123cc82d66acfe2573cc581acddd84f8c97a1b4acef750eabb0f6e70772ba5e"
+      }
+    ]
+  },
+  {
+    "Tool Name": "strings64a",
+    "Developer": "Sysinternals",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "83525d986ffcab91286bf03f9690b4241374e668",
+        "SHA-256": "128ddf146edb4c72b48588a57f5fdc4528b870ba0fb2b99bce500452ae436912",
+        "SHA-512": "474910dfc2350bcedaa260945e0aacf9801298a09472dd25039c3f84bf0345d0f6bd458fac5f53c05672af5398a2c2897a220757b4d538bc4710544dd474bb3f"
+      }
+    ]
+  },
+  {
+    "Tool Name": "tcpvcon",
+    "Developer": "Sysinternals",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "6b936b5a5b4451bc4f147dad6cd2a7072a799d03",
+        "SHA-256": "37621bdac3ced1103278e8c0ef7b73dfa1cbe9becfbaff421a46fbc78d636b5f",
+        "SHA-512": "8060b018f256ddf4dbde002b6d6b526362c617cbe8f1930a88cb4f191542240530658e8a7b6ed5c496436bcafaac0a6898e67187c3c8854e73ce6f66809c5fd0"
+      }
+    ]
+  },
+  {
+    "Tool Name": "tcpvcon64",
+    "Developer": "Sysinternals",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "402b0d55f36e67153939b5ec9a91493e2671b9db",
+        "SHA-256": "f9fdc027050d59608062a95c41e3965e3800fd5a91f35de080a432d62bd129c1",
+        "SHA-512": "193e4451dc5bfd0aadd9f9d8450f4f31b8189d8bc36fa1b16dc935c5848a975a72a7f46e60d2f4b9f9f8e65a27c8bb7ccfc01359598025a0d46b138bc5903e44"
+      }
+    ]
+  },
+  {
+    "Tool Name": "tcpvcon64a",
+    "Developer": "Sysinternals",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "4b00337b1bf413fe69be70f28ead3685569fa480",
+        "SHA-256": "0e85278ca6617dcd61af1e84dea1e3049be0539ca492b5731ddf85545db00390",
+        "SHA-512": "80c741ea2bb7d1cf672a75b0ae4068fb465a5c87b49efbafef6edc4dd56576d5f7f5fde6e272606142d3678cbf38e4b11081d6e5e4ba9f52950b0f5608e055f9"
+      }
+    ]
+  },
+  {
+    "Tool Name": "tcpview",
+    "Developer": "Sysinternals",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "8b14f5345bfcfac08c31c284c1a0eee2cd53bcfb",
+        "SHA-256": "9775b4bbe23b8eb93727efe0a6d0b160ae5132a10b223f43200499cf0051a18f",
+        "SHA-512": "7b9cd587ba53f632a1eff914a6a4bfc345b2232ed6dc02dfefa9bc9aebe06ff7836c1698077f41483a34b0610e92549b1a4baf8b9e9b29c28469f53ec6722e0c"
+      }
+    ]
+  },
+  {
+    "Tool Name": "tcpview64",
+    "Developer": "Sysinternals",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "e59dc87c158bb02690e577d3d1bdb169cf89eee6",
+        "SHA-256": "0cbcb7ec4a042622b0d9d91b18f908e4208e4725ee1fa74a3555c4dcb622cfc1",
+        "SHA-512": "25bf745ff9a61d4ad7a02c1fc39f4972941d90ebf2eef07fbc6e7124629e90c28be6191cae35a403ffb7c9e55968371ba2d46bfe807939de5c35909584677160"
+      }
+    ]
+  },
+  {
+    "Tool Name": "tcpview64a",
+    "Developer": "Sysinternals",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "f2ad2f1d1316aaca85e3071020a7c97588417149",
+        "SHA-256": "fca26bd5a35267a2ff19317c9e4f7642517d9d8795dcf50c65ff036298d6255b",
+        "SHA-512": "f0ac49732d88ee3527af4473fa05a7a1d9756b70c61e73e7655edc42118423b371fa9ed5777f9b05abcf84a883e515cd4c8b6dfac13027c17c72d2a8f5102633"
+      }
+    ]
+  },
+  {
+    "Tool Name": "winpmem_mini_x64_rc2",
+    "Developer": "Sysinternals",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "e460ca732204740674c27073e0fa478f334420fc",
+        "SHA-256": "a4d516b6fcaf3b5b1d4ee709ce86f8eabf1d8028b3a83101479b7568b933d21b",
+        "SHA-512": "56cf1a2a24170ac9b57bb0dda57d3d107b322934a84719edc22914ed5d88a1eb66cc54a4379551a32421eb23af89325c9bd04f01daea196cd31887ec5c087d85"
+      }
+    ]
+  },
+  {
+    "Tool Name": "VigilsRegistryScanner",
+    "Developer": "Vigil",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "b738782992ca2ba2e5576a609d116d6d40d19eba",
+        "SHA-256": "d78952495f6861372be99e3e11697c793b0b4b4db2d59eac14b22b3bf781fee4",
+        "SHA-512": "116a24c100da7321804211189befff926b31770d9e5d2f4401d4e0e740ae35d7f0c487cac471eae7793a8c2202b43c002e418c01c43ffbbdcb782cb68340c2d5"
+      }
+    ]
+  },
+  {
+    "Tool Name": "VigilsTaskParser",
+    "Developer": "Vigil",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "85ee4b1713f77e4cfab68aa962968d6d3fa0a45d",
+        "SHA-256": "5f3a99c951018c76f4e14caaf0dd24ea74d33c6e84da4d6b0ed2fb6f064efcf1",
+        "SHA-512": "da23433ec6764882e428fe0d534d448ea755e52f6577d0bd3968c0292d23c5d07d2a2930b11190f8ab5cc413c7b68a66173117652758b3d1fe6db26a49cd6dcd"
+      }
+    ]
+  },
+  {
+    "Tool Name": "vol-rs-gui",
+    "Developer": "Vigil",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "a5b61db7ce3ff5119a908e6ae14ee5669ee4657b",
+        "SHA-256": "1cd09236bf0635c5d54b073ca760d46c270465d136c638539ba45ecc40a8cb46",
+        "SHA-512": "23423306f187a20b0d21507f140dea95d437ac6a53b29f6f62f99ec6fa401ceca5fb6d07dbae676331504c93bd4a1c17323a402f5375d782d6c890672edd4935"
+      }
+    ]
+  },
+  {
+    "Tool Name": "AppCompatCacheParser",
+    "Developer": "Zimmerman",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "4e34b1990c6f357ce8280132194a11503238b294",
+        "SHA-256": "08316ad3d4d6529b15fb5789ac7b2e7f352145d43077e6a26a9971666e6af9e4",
+        "SHA-512": "7d77810e0950170e4ddf29d6344dbdc604221006ba8d7855c2bb46b9272c168b84fa7462b5ddfa18f94060374847b7efa891a3cb5c20ab8dd6f33f103da702fe"
+      }
+    ]
+  },
+  {
+    "Tool Name": "bstrings",
+    "Developer": "Zimmerman",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "7d5c503de61adcddb508a4f16b6d9f4d119f4af8",
+        "SHA-256": "3e992fcdb5901fe013ad2289b0f63cfc4ebb794ffb567714fb5578424c162826",
+        "SHA-512": "c51741d21c1940a6a80a69b4faadca51aef41985b64ce6a887db492a4dec4fa769bdfa759135c516b0a4f0ba67f9cf62ef91bf8b6dd300c4240754ace269a3e7"
+      }
+    ]
+  },
+  {
+    "Tool Name": "JumpListExplorer",
+    "Developer": "Zimmerman",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "42292a10c12800704dffd1daf5df0524410685cc",
+        "SHA-256": "282155aafbd5d7bd1d8f87b8a6d71a4ead885d9ee1d6ade35dcecbf2b1f156e5",
+        "SHA-512": "d311cc57d183a5d9f985e078c3c5bb717ba833cbd3ff7cdace9e8da9bd56199f2a99ae2a4c412aa75edace6202ad0761208c0adf674a6c49e60ccea1cfdb8ae7"
+      }
+    ]
+  },
+  {
+    "Tool Name": "MFTECmd",
+    "Developer": "Zimmerman",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "65952dd7793c5b1ad32dd5724e7605c93f5db34e",
+        "SHA-256": "74c83436ef6fa2b0d276cb496aed3fc940dd72e12596492527383c8591c2675b",
+        "SHA-512": "915f6d82bd2b45751e4947b52f10a36e7bf3b546266bd8f921ceccbf0c06bfc4f4d7e2921fc0a8e2018c5161cfe70abb2818b3897d10b933d87ae60aba778e1a"
+      }
+    ]
+  },
+  {
+    "Tool Name": "PECmd",
+    "Developer": "Zimmerman",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "68799e586f26e4b9475188d930f35ae3dd83fcfe",
+        "SHA-256": "8e35e1b0b922c33c77fbffd1ecfb10f79f58cf6a3ae8aed6c61d3f1bb2e4bb93",
+        "SHA-512": "d77829fa8695c60719130b1b710d62318eb0801ca8fb5f22f494387fbcdd08a827d4bad6eb858f4ec2489a0a75bc71bb18c8328772f77394a20b59bca2ae602d"
+      }
+    ]
+  },
+  {
+    "Tool Name": "RBCmd",
+    "Developer": "Zimmerman",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "804fc08f3c885289e87440a71b7dc7e74ed1f881",
+        "SHA-256": "ae0660e813699f3a5f08bc0aadbf342c414992ec3fb6041241bb893b7d92071a",
+        "SHA-512": "07300a63c67f61e0cd75f9ea01895385c7d2624ea697da55f3023d147141e53244db09b1cc5b44dbbe728e119d378178e4165d81286a42f4d229bfdc2e32dc5e"
+      }
+    ]
+  },
+  {
+    "Tool Name": "RecentFileCacheParser",
+    "Developer": "Zimmerman",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "9706c73a98ac1507b0e93ccd644e35f8946059be",
+        "SHA-256": "f42e64e1494f8abbb84465fa366260d89ed5f58670898a7cd2d9ecfb18795ef1",
+        "SHA-512": "f88e835493659fd10c8ed809d1bd937553eb6a27d2d30d3d1aec9621af6990182fdd237d6c60a8c3e10627deab5db4fe081fdc3ff446dd34f9a8aa124968bc5c"
+      }
+    ]
+  },
+  {
+    "Tool Name": "RECmd",
+    "Developer": "Zimmerman",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "54ae6e8adcb376ab4684e601e69b636d7c83685b",
+        "SHA-256": "7f26259f755ba7a3c76a1688a1f6719e420a921c0e8fef26afa1dc7b991af10d",
+        "SHA-512": "5d3db4c87d8f31a5408fa6be2e5307925243644f16eb51d7c8f2f1cd5db2b3fdc02e883dd7fbf407b87fd13fa71699ff571950e1c59795a61e433b9231e6b334"
+      }
+    ]
+  },
+  {
+    "Tool Name": "RegistryExplorer",
+    "Developer": "Zimmerman",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "55f8627660be3aba9452b82d668350c1cfe9d3e8",
+        "SHA-256": "02e36f6e50b1d10f18e76ac81f2e27396991cbaf84558d5469529b827ce4a8d6",
+        "SHA-512": "8b3f5303e1acdbdedd203721921546cc470743ca0367483d33754b7eff647d099480e5b6a81c81d39ea38f014347f8aa86755121f8abdc553851e809eb116d31"
+      }
+    ]
+  },
+  {
+    "Tool Name": "ShellBagsExplorer",
+    "Developer": "Zimmerman",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "ad098af2dfada16412c8221a67f2475dbac002ad",
+        "SHA-256": "00be7c2ca6ddc478b3db022642c4b30e7e0e3813b23bc08d3a97e004f7eb5ed1",
+        "SHA-512": "9d1bff303b13a1ebe3d4667c5ea4d3266858be7fff2bb9a2e69c73efd57dae9c5dc7541c6005d92f47cc955e423d99f49411552f2e374d1e4685775eff6040a5"
+      }
+    ]
+  },
+  {
+    "Tool Name": "SrumECmd",
+    "Developer": "Zimmerman",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "5e06b314bd7d577dc2ba55d3cb7236ba7628098c",
+        "SHA-256": "ceaafc0bbfc854cb84d4c5dbaad682368911f1d212dade5403f656be610c0de5",
+        "SHA-512": "fff0bc28f5a169b65092282b685c9c8fe0d07cff35997bd89c069543fac413e45d535b5f9bbc8fb6096eda9acc59f0ed7600321012a9916cbefb0ffeab1b7b7c"
+      }
+    ]
+  },
+  {
+    "Tool Name": "TimelineExplorer",
+    "Developer": "Zimmerman",
+    "Versions": [
+      {
+        "Version": "1",
+        "SHA-1": "5e6620014094ac18502a0fb4fbf68cb77b51f4ea",
+        "SHA-256": "f64ffa9a4e9f0eb2be486d0f8aee93adeb12d0912ee2f4846b03c0616e2e9fba",
+        "SHA-512": "4eda30c138513a2f96d09613995e964ebbf30f603b6908eec033e593c16eb6969ce3bc4f245db804f3eaf63d3cb407a8237ae4e650106d216f4fc371597907ed"
+      }
+    ]
+  }
+]
